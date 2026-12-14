@@ -8,20 +8,20 @@ Phrase choc : Suis un détective qui essaye de résoudre le cas d’une jeune di
 
 ### Le public cible
 
-Nommer le public cible : les joueurs de 16 à 25 ans qui aiment les jeux avec une histoire et des jeux de plateforme. 
+Nommer le public cible : les joueurs de 16 à 25 ans qui aiment les jeux avec une histoire et explorer un monde. 
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : du fun et qu'il se projete dans l'univers
 
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
+| slay the princess | histoire immersive | le prix/ temps de jeu | le style 2d anime |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
 
-- Catégorie et genre : jeu plateforme, visual novel, ...
+- Catégorie et genre : visual novel, ...
 - Plateforme(s) : itch, steam, 
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Dans 7 jours tu dois trouver le jeune, comme le dit la lettre trouvée dans sa chambre, où tu joues un jeu platforme comme le detective pendant le jour et la victime dans la nuit.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu peut prendre 13 heure et tu recommence pour trouver des fins différentes.
@@ -31,7 +31,7 @@ Ce qui est important pour ce public : ...
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Réussir de finir des platforms pour être plus proche de trouver le jeune
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Au debut c'est plus facile et le plus tu joues le plus ca deviens difficile.
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Au debut c'est plus facile a trouver des enigmes et le plus tu joues le plus ca deviens difficile.
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Tu continue avec le histoire et quand tu trouve un lieu indice important, tu peut te promoner pour trouver des indices sans avertir des ennemis proches. 
     - Mécanique cœur : ...
