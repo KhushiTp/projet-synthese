@@ -51,7 +51,7 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 ## 3. La direction artistique (moodboard)
 
-!(moodboard)[moodboard_portrait.jpg]
+![moodboard](moodboard_portrait.jpg)
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 2D, vue de haut
 - Palette/ambiance : mystérieuse/sombre
@@ -64,12 +64,13 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+![Écran principal](ecran_principale_de_jeu.jpg)
+![HUD](hud.jpg)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
 
+![phase 3](tableau_enquete.jpg)
 ## 5. Le plan de développement
 
 ### Préproduction
