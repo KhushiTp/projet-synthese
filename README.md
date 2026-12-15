@@ -96,7 +96,7 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 - Tâche : optimiser la difficulté des inflitrations
 - Tâche : preparer des bandes-d'annonces et le lancement du jeu 
 - Intervenants : développeurs, testeurs bêta, 
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : Version complete du jeu
 
 ### Opération
 
@@ -108,16 +108,16 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
+- Risque 1 : énigmes trop difficile (solution : trouver la balence)
 - Risque 2 : ... (solution : ...)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Du merch |
+| 2 | L’accès au bêta de jeu plus rapide |
+| 3 | Developpement d’un DLC  |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
@@ -129,6 +129,6 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Titre de l'image », par 12 minutes, [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : Gemini
