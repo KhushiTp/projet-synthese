@@ -16,8 +16,8 @@ Ce qui est important pour ce public : du fun et qu'il se projette dans l'univers
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Slay the princess | histoire immersive | le prix comparé au temps de jeu | Il y a du gameplay avec la narration |
-| ... | ... | ... | ... |
+| Slay the princess | histoire immersive avec des choix marquantes | le prix comparé au temps de jeu pour certains joueurs | Il y a du gameplay avec la narration |
+| Undertale | personnages attachants avec une histoire immersive | jeu assez minimaliste | le tableau d'énquete et les phases d'inspection |
 
 ## 2. Le concept
 
@@ -33,7 +33,7 @@ Ce qui est important pour ce public : du fun et qu'il se projette dans l'univers
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Réussir de résoudre des lieux de crimes pour être plus proche de trouver le jeune.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Au début c'est plus facile à trouver des énigmes et le plus tu joues le plus ça devient difficile car les mécaniques de jeux s'accumulent.
 - **Les mécaniques** :
-    - Objectif : Tu continues avec l'histoire et quand tu trouves un lieu avec des indices importants, tu peux te promener pour trouver des indices sans avertir des mécanisme proches ex: cameras, pièges etc.
+    - Objectif : tu continues avec l'histoire et quand tu trouves un lieu avec des indices importants, tu peux te promener pour trouver des indices sans avertir des mécanisme proches ex: cameras, pièges etc.
     - Condition de victoire: trouver tous les bons indices dans des runs et au final réussir à trouver le jeune,
     - Condition de défaite: ne pas trouver des bons indices dans des runs et au final ne pas réussir à trouver le jeune.
     - Mécanique cœur : un tableau d'enquête (menu que tu as toujours avec toi) où tu déduis le mystère à l'aide des indices que tu as trouvé 
