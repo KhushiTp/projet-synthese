@@ -66,6 +66,7 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 ![Écran principal](ecran_principale_de_jeu.jpg)
 ![HUD](hud.jpg)
+![Menu](menu.jpg)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
