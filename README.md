@@ -53,8 +53,8 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 ![moodboard](moodboard_portrait.jpg)
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 2D, vue de haut
-- Palette/ambiance : mystérieuse/sombre
+- Style visuel : 2D, vue de haut. C'esat plus facile a trouver des indices avec cette format.
+- Palette/ambiance : mystérieuse/sombre/ ambiance detective
     - Quel est le lien avec le projet? aide a créer de l'atmosphere du suspence et du mystère
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : typo NOTO serif pour le titre et pt sans pour l'interface
     - Quel est le lien avec le projet? car c'est élegent et ancienne pour le titre et c'est simple pour l'interface
