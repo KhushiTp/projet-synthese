@@ -16,12 +16,12 @@ Ce qui est important pour ce public : du fun et qu'il se projete dans l'univers
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| slay the princess | histoire immersive | le prix comparé au temps de jeu |  |
+| slay the princess | histoire immersive | le prix comparé au temps de jeu | Il y a du gameplay |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
 
-- Catégorie et genre : visual novel, mystère, aventure
+- Catégorie et genre : visual novel, mystère, monde ouvert
 - Plateforme(s) : itch, steam
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu infiltres des bâtiments pour trouver des enigmes pour sauver le jeune disparu.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu peut prendre 7 heures et tu recommences pour trouver des fins différentes. 
@@ -35,14 +35,15 @@ Ce qui est important pour ce public : du fun et qu'il se projete dans l'univers
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Tu continue avec l'histoire et quand tu trouves un lieu avec des indices importants, tu peut te promener pour trouver des indices sans avertir des mécanisme proches ex: cameras, pieges etc. Condition de victoire: trouver toutes les bonnes indices dans des runs et au final reussir à trouver le jeune,
 Condition de défaite: ne pas trouver des bonnes indices dans des runs et au final ne pas reussir à trouver le jeune.
-    - Mécanique cœur : un tableau d'enquete(menu que tu a toujours avec toi)
+    - Mécanique cœur : un tableau d'enquete(menu que tu a toujours avec toi) où tu déduis le mystère a l'aide des indices que tu as trouvé 
     - Mécanique secondaire : des accessoire (qui augmente de l'intelect) que tu peut acheter avec des coins que tu gagne avec ton salaire par jour
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : inflitrer des zone ou se trouvent des indices → trouver des indices/ne pas trouver des indices → tu continue le histoire/tu recommence le run
-    - Phase 1 : ... (transition : ...)
-    - Phase 2 : ... (transition : ...)
+    - Boucle (action → rétroaction → récompense) : infilter des zone ou se trouvent des indices → trouver des indices/ne pas trouver des indices → tu continue le histoire et gagne d'argent/tu recommence le run
+    - Phase 1 : visuel novel (transition :  monde ouvert)
+    - Phase 2 : monde ouvert (transition : entrer un lieu à inspecter)
+    - Phase 3 : phase d'inspection (transition : court resumé + info des indices trouvée + récompenses gagnées)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Le personnage principale, soit le détective Jassus, et des personnages secondaires, soit ses coéquipiers, les autres gens importantes a l'histoire principale et les NPC que on peut interagir avec. Jassus veut trouver le jeune pour qu'il ne perde pas son travail. Jassus est un enquêteur de haut niveau donc il pense en tableau d'enquête qui est la mécanique cœur.
 
 ### En quoi le concept répond aux attentes du public
 
