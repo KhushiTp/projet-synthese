@@ -16,12 +16,12 @@ Ce qui est important pour ce public : du fun et qu'il se projete dans l'univers
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| slay the princess | histoire immersive | le prix/ temps de jeu | le style 2d anime |
+| slay the princess | histoire immersive | le prix comparé au temps de jeu |  |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
 
-- Catégorie et genre : visual novel, 2d
+- Catégorie et genre : visual novel, mystère, aventure
 - Plateforme(s) : itch, steam
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu infiltres des bâtiments pour trouver des enigmes pour sauver le jeune disparu.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu peut prendre 7 heures et tu recommences pour trouver des fins différentes. 
@@ -52,12 +52,12 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 2D, vue de haut
+- Palette/ambiance : mystérieuse/sombre
+    - Quel est le lien avec le projet? aide a créer de l'atmosphere du suspence et du mystère
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : typo serif pour le titre et aptos pour l'interface
+    - Quel est le lien avec le projet? car c'est élegent et ancienne pour le titre et c'est simple pour l'interface
+- Ambiance sonore et musique : pluie, murmures, piano/violon
 
 ## 4. La maquette
 
