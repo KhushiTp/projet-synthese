@@ -16,14 +16,14 @@ Ce qui est important pour ce public : du fun et qu'il se projette dans l'univers
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| Slay the princess | histoire immersive | le prix comparé au temps de jeu | Il y a du gameplay |
+| Slay the princess | histoire immersive | le prix comparé au temps de jeu | Il y a du gameplay avec la narration |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
 
 - Catégorie et genre : Visual novel, mystère, monde ouvert
 - Plateforme(s) : itch.io, steam
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu infiltres des bâtiments pour trouver des énigmes pour sauver le jeune disparu.
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu infiltres des bâtiments différentes pour trouver des énigmes pour sauver le jeune disparu.
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu peut prendre 7 heures et tu recommences pour trouver des fins différentes. 
 
 ### Les éléments importants appliqués au projet
@@ -109,18 +109,18 @@ Jeu avec une histoire riche avec des aspects OpenWorld et une bonne balance de g
 
 ### Les risques
 
-- Risque 1 : énigmes trop difficile (solution : trouver la balance)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Énigmes trop difficile (solution : trouver la balance)
+- Risque 2 : Charge trop lourde si équipe est petite (solution : Prendre le temps avant de lancer le jeu et séparer les travaux le plus possible)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | Du merch |
-| 2 | L’accès au bêta de jeu plus rapide |
-| 3 | Développement d’un DLC  |
+| 10$ | Du merch |
+| 30$ | L’accès au bêta de jeu plus rapide |
+| 60$ | Développement d’un DLC  |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : poster des vidéos sur Instagram, TikTok etc. (pourquoi elle rejoint le public cible : Il y a des gens de public cible dans des médias sociaux)
 
 ## 7. La conclusion
 
@@ -131,4 +131,4 @@ Jeu avec une histoire riche avec des aspects OpenWorld et une bonne balance de g
 ## 8. Sources et crédits
 
 - « Titre de l'image », par 12 minutes, [12 minutes](https://www.gamesradar.com/12-minutes-walkthrough-guide-endings/), [Licence](https://store.steampowered.com/app/1097200/Twelve_Minutes/)
-- Contenu généré par IA : gémimi auto, requête utilisée : créer des images
+- Contenu généré par IA : gémimi auto, requête utilisée : creation des images
