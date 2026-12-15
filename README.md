@@ -1,6 +1,6 @@
 # Jassus
 
-Phrase choc : Suis un détective qui essaye de résoudre le cas d’une jeune disparue qui a la remède de cancer.
+Phrase choc : Suis un détective qui essaye de résoudre le cas d’un jeune disparu qui a la recette du remède de cancer.
 - Type de projet : jeu vidéo
 - Auteur : Khushi Thapa
 
@@ -21,23 +21,24 @@ Ce qui est important pour ce public : du fun et qu'il se projete dans l'univers
 
 ## 2. Le concept
 
-- Catégorie et genre : visual novel, ...
-- Plateforme(s) : itch, steam, 
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : Dans 7 jours tu dois trouver le jeune, comme le dit la lettre trouvée dans sa chambre, où tu joues un jeu platforme comme le detective pendant le jour et la victime dans la nuit.
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu peut prendre 13 heure et tu recommence pour trouver des fins différentes.
+- Catégorie et genre : visual novel, 2d
+- Plateforme(s) : itch, steam
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu infiltres des bâtiments pour trouver des enigmes pour sauver le jeune disparu.
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le jeu peut prendre 7 heures et tu recommences pour trouver des fins différentes. 
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Réussir de finir des platforms pour être plus proche de trouver le jeune
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Au debut c'est plus facile a trouver des enigmes et le plus tu joues le plus ca deviens difficile.
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Réussir de resoudre des lieux de crimes pour être plus proche de trouver le jeune.
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Au debut c'est plus facile a trouver des enigmes et le plus tu joues le plus ca deviens difficile car les mecaqunique de jeux s'accumulent.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : Tu continue avec le histoire et quand tu trouve un lieu indice important, tu peut te promoner pour trouver des indices sans avertir des ennemis proches. 
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
+    - Objectif, condition de victoire, condition de défaite : Tu continue avec l'histoire et quand tu trouves un lieu avec des indices importants, tu peut te promener pour trouver des indices sans avertir des mécanisme proches ex: cameras, pieges etc. Condition de victoire: trouver toutes les bonnes indices dans des runs et au final reussir à trouver le jeune,
+Condition de défaite: ne pas trouver des bonnes indices dans des runs et au final ne pas reussir à trouver le jeune.
+    - Mécanique cœur : un tableau d'enquete(menu que tu a toujours avec toi)
+    - Mécanique secondaire : des accessoire (qui augmente de l'intelect) que tu peut acheter avec des coins que tu gagne avec ton salaire par jour
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
+    - Boucle (action → rétroaction → récompense) : inflitrer des zone ou se trouvent des indices → trouver des indices/ne pas trouver des indices → tu continue le histoire/tu recommence le run
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
