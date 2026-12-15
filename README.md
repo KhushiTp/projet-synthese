@@ -51,7 +51,7 @@ Condition de défaite: ne pas trouver des bonnes indices dans des runs et au fin
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+!(moodboard)[moodboard_portrait.jpg]
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 2D, vue de haut
 - Palette/ambiance : mystérieuse/sombre
